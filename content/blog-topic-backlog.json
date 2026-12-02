@@ -1124,7 +1124,8 @@
         "otel bulunabilirliği"
       ],
       "angle": "Büyük etkinliklerin otel doluluğu, trafik ve ulaşım üzerindeki genel etkisini ve erken planlama mantığını anlat. Belirli etkinlik adı/tarih ve fiyat artışı oranı uydurma; Art Basel yazısını tekrarlama; güncel takvimi resmî duyurudan öğren. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-02"
     },
     {
       "id": "ocean-drive",
