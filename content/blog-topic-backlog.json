@@ -1142,7 +1142,8 @@
         "Miami Beach gece"
       ],
       "angle": "Art Deco binalarının gündüz fotoğraf, akşam canlı atmosfer olarak nasıl farklı hissettirdiğini ve restoran önündeki çağrı yapan görevlilerle ilgili 'fiyatı önceden sor' tavsiyesini anlat. Güvenlik hükmü verme, fiyat uydurma. Plaj rehberine girme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-03"
     },
     {
       "id": "honeymoon",
