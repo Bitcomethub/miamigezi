@@ -1162,6 +1162,244 @@
       "angle": "Gün batımı noktası, sakin restoran, tekne/yürüyüş seçenekleri ve rezervasyonu erken yapma mantığını anlat. Belirli mekân veya fiyat uydurma; gece hayatı kuralları yazısını tekrar etme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
       "status": "published",
       "publishedAt": "2026-12-04"
+    },
+    {
+      "id": "q-deniz",
+      "slug": "miamide-denize-girilir-mi-ay-ay",
+      "title": "Miami'de Denize Girilir mi? Ay Ay Deniz Keyfi",
+      "question": "Miami'de yılın hangi döneminde denize girilir?",
+      "category": "Plajlar",
+      "cluster": "plaj",
+      "priority": 1,
+      "keywords": [
+        "Miami denize girilir mi",
+        "Miami deniz suyu sıcaklığı",
+        "Miami deniz",
+        "kışın Miami denizi"
+      ],
+      "angle": "Mevsimlere göre denize girme deneyimini genel olarak anlat; sıcaklık rakamı verme, NOAA/yerel kaynağa yönlendir. Plaj rehberini tekrar etme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-adalar",
+      "slug": "miami-cevresinde-adalar-ve-gunubirlik-geziler",
+      "title": "Miami Çevresindeki Adalar: Hangisi Günübirlik Gezilir?",
+      "question": "Miami yakınında hangi adalar gezilebilir?",
+      "category": "Gezilecek Yerler",
+      "cluster": "gezi",
+      "priority": 1,
+      "keywords": [
+        "Miami adaları",
+        "Key Biscayne",
+        "Virginia Key",
+        "günübirlik ada gezisi"
+      ],
+      "angle": "Key Biscayne, Virginia Key, Fisher Island gibi erişim farklarını anlat; mesafe/ücret rakamı verme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-biscayne",
+      "slug": "biscayne-bay-nedir-nasil-gezilir",
+      "title": "Biscayne Körfezi (Biscayne Bay) Nedir, Nasıl Gezilir?",
+      "question": "Biscayne Bay'de ne yapılır?",
+      "category": "Gezilecek Yerler",
+      "cluster": "gezi",
+      "priority": 1,
+      "keywords": [
+        "Biscayne Bay",
+        "Biscayne koyu",
+        "Miami körfez",
+        "Biscayne ulusal parkı"
+      ],
+      "angle": "Körfezin kıyıdan ve sudan gezilme biçimleri, milli park ile şehir kıyısı farkı. Tekne turu yazısını tekrar etme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-kw",
+      "slug": "miami-key-west-arasi-mesafe-ve-yol",
+      "title": "Miami Key West Arası Kaç Km ve Yol Nasıl Geçer?",
+      "question": "Miami'den Key West'e mesafe ne kadar, yol nasıl?",
+      "category": "Ulaşım",
+      "cluster": "ucus",
+      "priority": 1,
+      "keywords": [
+        "Miami Key West arası kaç km",
+        "Key West yolu",
+        "Overseas Highway",
+        "Miami Key West mesafe"
+      ],
+      "angle": "Overseas Highway, yaklaşık mesafe yaygın bilinen değer olarak \"yaklaşık 260 km\" ifadesiyle ve süre trafiğe bağlı; günübirlik yazısını tekrar etme, yolun kendisine odaklan. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-saat",
+      "slug": "miami-saat-farki-turkiye",
+      "title": "Miami ile Türkiye Arasında Saat Farkı ve Uyum",
+      "question": "Miami ile Türkiye arasında saat farkı kaç?",
+      "category": "Pratik Bilgi",
+      "cluster": "pratik",
+      "priority": 1,
+      "keywords": [
+        "Miami saat kaç",
+        "Miami Türkiye saat farkı",
+        "Miami yerel saat",
+        "yaz saati"
+      ],
+      "angle": "Florida Eastern Time; Türkiye yıl boyu UTC+3, ABD yaz saati nedeniyle fark 7 ya da 8 saat. Jet lag yazısını tekrar etme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-kar",
+      "slug": "miamide-kis-kar-yagar-mi",
+      "title": "Miami'de Kışın Kar Yağar mı, Hava Nasıl Olur?",
+      "question": "Miami'de kar yağar mı?",
+      "category": "Hava & Sezon",
+      "cluster": "sezon",
+      "priority": 2,
+      "keywords": [
+        "Miami de kar yağıyor mu",
+        "Miami de kış",
+        "Miami kış havası",
+        "kışın Miami ne giyilir"
+      ],
+      "angle": "Miami tropikal iklim, kar beklenen bir durum değildir; kışın serin günler olabilir. Ocak/Aralık yazılarını tekrar etme, kıyafet tavsiyesi ver. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-outlet",
+      "slug": "miami-outlet-alisveris-rehberi",
+      "title": "Miami Outlet Alışverişi: Sawgrass, Dolphin ve Diğerleri",
+      "question": "Miami'de outlet alışverişi nerede yapılır?",
+      "category": "Alışveriş",
+      "cluster": "alisveris",
+      "priority": 1,
+      "keywords": [
+        "Miami outlet mağazaları",
+        "Miami en iyi outlet",
+        "Sawgrass Mills",
+        "Dolphin Mall"
+      ],
+      "angle": "Sawgrass Mills (Sunrise), Dolphin Mall (Miami) gibi bilinen merkezlerin konum ve ulaşım farkı; indirim oranı ve fiyat verme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-alinir",
+      "slug": "miamiden-ne-alinir-valiz-listesi",
+      "title": "Miami'den Ne Alınır? Valize Sığacak Fikirler",
+      "question": "Miami'den Türkiye'ye ne alınır?",
+      "category": "Alışveriş",
+      "cluster": "alisveris",
+      "priority": 2,
+      "keywords": [
+        "Miami den ne alınır",
+        "Miami hediyelik",
+        "Miami alışveriş listesi",
+        "gümrük limiti"
+      ],
+      "angle": "Alışveriş kategorileri ve gümrük/bagaj dikkat noktaları; gümrük limit rakamı verme, gümrük yazısına yönlendir. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-otopark",
+      "slug": "miamide-otopark-ucretli-oteller-ve-ucretsiz-secenekler",
+      "title": "Miami Otellerinde Otopark Ücreti: Nelere Bakmalı?",
+      "question": "Miami otellerinde otopark ücretli mi?",
+      "category": "Konaklama",
+      "cluster": "konaklama",
+      "priority": 2,
+      "keywords": [
+        "Miami ücretsiz otopark otelleri",
+        "Miami otel otopark",
+        "valet parking Miami",
+        "otel gizli masraf"
+      ],
+      "angle": "Valet/self parking farkı, rezervasyonda nasıl kontrol edilir; belirli otel ve fiyat uydurma. Resort fee yazısını tekrar etme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-alkol",
+      "slug": "abd-miami-alkol-yasi-ve-kimlik",
+      "title": "Miami'de Alkol Yaşı ve Kimlik Kontrolü",
+      "question": "Miami'de kaç yaşında alkol alınır?",
+      "category": "Pratik Bilgi",
+      "cluster": "pratik",
+      "priority": 2,
+      "keywords": [
+        "Amerikada alkol yaşı",
+        "Miami alkol yaşı",
+        "kimlik kontrolü",
+        "pasaport yanında taşımak"
+      ],
+      "angle": "ABD genelinde 21 yaş; kimlik kontrolü pratiği. Alkol kuralları yazısını tekrar etme, yaş ve kimliğe odaklan. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-gezi3",
+      "slug": "miamide-3-gunluk-gezi-plani",
+      "title": "Miami'de 3 Günlük Gezi Planı",
+      "question": "Miami'de 3 günde nereler gezilir?",
+      "category": "Gezilecek Yerler",
+      "cluster": "gezi",
+      "priority": 1,
+      "keywords": [
+        "Miami de gezilecek yerler",
+        "Miami 3 gün",
+        "Miami gezi planı",
+        "Miami de görülmesi gereken yerler"
+      ],
+      "angle": "South Beach, Wynwood, Little Havana, Coconut Grove/Coral Gables eksenli gün planı; süre ve ücret uydurma. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-gezi1",
+      "slug": "miamide-1-gunde-ne-gezilir",
+      "title": "Miami'de 1 Günde Ne Gezilir? Aktarma Planı",
+      "question": "Miami'de tek günde ne yapılır?",
+      "category": "Gezilecek Yerler",
+      "cluster": "gezi",
+      "priority": 2,
+      "keywords": [
+        "Miami 1 gün",
+        "Miami aktarma gezi",
+        "Miami hızlı tur",
+        "Miami nasıl gezilir"
+      ],
+      "angle": "Aktarma/kruvaziyer öncesi tek gün; havalimanından dönüş payı uyarısı. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-sahil",
+      "slug": "miamide-hangi-plaj-kime-gore",
+      "title": "Miami'de Hangi Plaj Size Göre?",
+      "question": "Miami'de hangi plaj seçilmeli?",
+      "category": "Plajlar",
+      "cluster": "plaj",
+      "priority": 1,
+      "keywords": [
+        "Miami sahilleri",
+        "Miami plajları",
+        "aile plajı Miami",
+        "sakin plaj Miami"
+      ],
+      "angle": "South Beach, Mid-Beach, Surfside, Crandon Park, Haulover farklarını karakter olarak anlat; ücret verme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
+    },
+    {
+      "id": "q-dining",
+      "slug": "south-beach-brickell-wynwood-yemek-semtleri",
+      "title": "Miami'de Yemek İçin Hangi Semt?",
+      "question": "Miami'de yemek için nereye gidilir?",
+      "category": "Yeme İçme",
+      "cluster": "pratik",
+      "priority": 2,
+      "keywords": [
+        "Miami de ne yenir",
+        "Miami restoran semtleri",
+        "Brickell restoran",
+        "Wynwood yemek"
+      ],
+      "angle": "Semt karakterleri; restoran adı ve fiyat uydurma. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
+      "status": "pending"
     }
   ]
 }
