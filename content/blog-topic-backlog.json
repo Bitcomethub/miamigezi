@@ -1250,7 +1250,8 @@
         "yaz saati"
       ],
       "angle": "Florida Eastern Time; Türkiye yıl boyu UTC+3, ABD yaz saati nedeniyle fark 7 ya da 8 saat. Jet lag yazısını tekrar etme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-26"
     },
     {
       "id": "q-kar",
