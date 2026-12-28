@@ -1354,7 +1354,8 @@
         "Miami de görülmesi gereken yerler"
       ],
       "angle": "South Beach, Wynwood, Little Havana, Coconut Grove/Coral Gables eksenli gün planı; süre ve ücret uydurma. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-28"
     },
     {
       "id": "q-gezi1",
