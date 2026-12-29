@@ -1389,7 +1389,8 @@
         "sakin plaj Miami"
       ],
       "angle": "South Beach, Mid-Beach, Surfside, Crandon Park, Haulover farklarını karakter olarak anlat; ücret verme. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2026-12-29"
     },
     {
       "id": "q-dining",
