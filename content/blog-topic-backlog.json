@@ -1340,7 +1340,8 @@
         "pasaport yanında taşımak"
       ],
       "angle": "ABD genelinde 21 yaş; kimlik kontrolü pratiği. Alkol kuralları yazısını tekrar etme, yaş ve kimliğe odaklan. Sayı, oran, fiyat ya da tarih UYDURMA; değişebilen bilgi için güncel bilginin resmî kaynaktan doğrulanması gerektiğini söyle. Bağlayıcı bilgi resmî kurumundur cümlesi zorunlu.",
-      "status": "pending"
+      "status": "published",
+      "publishedAt": "2027-01-02"
     },
     {
       "id": "q-gezi3",
